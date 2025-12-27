@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
+import {ProductList} from './product-item.components'
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet,ProductList],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
